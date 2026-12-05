@@ -7,7 +7,7 @@
 | Problem ID | `leetcode:17` |
 | Difficulty | Medium |
 | Topic | Strings |
-| Link | [Problem Statement](https://leetcode.com/problems/letter-combinations-of-a-phone-number/submissions/2210012804/) |
+| Link | [Problem Statement](https://leetcode.com/problems/letter-combinations-of-a-phone-number/submissions/2210317718/) |
 | Languages | `cpp` |
 | Saved Date | 2026-12-05 |
 
